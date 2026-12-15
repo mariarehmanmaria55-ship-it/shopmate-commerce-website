@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><style id="cm-theme" data-cm-theme="slate">@layer cm-theme{:root{--bg:#f8fafc;--surface:#ffffff;--surface-2:#f1f5f9;--border:#e2e8f0;--text:#0f172a;--muted:#475569;--primary:#4f46e5;--primary-fg:#ffffff;--primary-soft:#eef2ff;--primary-text:#4f46e5;--success:#047857;--success-soft:#d1fae5;--warning:#b45309;--warning-soft:#fef3c7;--danger:#b91c1c;--danger-soft:#fee2e2;--shadow:0 1px 2px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.06);--radius:12px;--font-sans:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--font-display:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--scheme:light;}*,*::before,*::after{box-sizing:border-box}html{color-scheme:var(--scheme)}body{margin:0;min-height:100vh;min-height:100dvh;background:var(--bg);color:var(--text);font:16px/1.6 var(--font-sans);-webkit-font-smoothing:antialiased}h1,h2,h3,h4{font-family:var(--font-display);line-height:1.2;color:var(--text);margin:0 0 .5em}h1{font-size:clamp(1.75rem,4vw,2.5rem)}h2{font-size:clamp(1.35rem,3vw,1.75rem)}h3{font-size:1.15rem}p{margin:0 0 1em}a{color:var(--primary-text)}img,video,svg,canvas{max-width:100%;height:auto}.container{width:min(1120px,100% - 32px);margin-inline:auto}.stack{display:flex;flex-direction:column;gap:1rem}.row{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}.muted{color:var(--muted)}.card{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.25rem}.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:40px;padding:.55rem 1.15rem;border-radius:999px;border:1px solid transparent;background:var(--primary);color:var(--primary-fg);font:600 .9rem/1 var(--font-sans);cursor:pointer;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}.btn:focus-visible,.input:focus-visible,.nav a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}.btn-outline{background:transparent;color:var(--text);border-color:var(--border)}.btn-ghost{background:transparent;color:var(--text)}.btn-ghost:hover,.btn-outline:hover{background:var(--surface-2)}.btn-sm{min-height:32px;padding:.35rem .8rem;font-size:.8rem}.badge{display:inline-flex;align-items:center;gap:.3rem;padding:.15rem .6rem;border-radius:999px;font-size:.75rem;font-weight:600;background:var(--surface-2);color:var(--text);white-space:nowrap}.badge-success{background:var(--success-soft);color:var(--success)}.badge-warning{background:var(--warning-soft);color:var(--warning)}.badge-danger{background:var(--danger-soft);color:var(--danger)}.badge-neutral{background:var(--surface-2);color:var(--muted)}.input,select.input,textarea.input{width:100%;min-height:40px;padding:.55rem .8rem;border-radius:calc(var(--radius) - 4px);border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit}.table-wrap{width:100%;overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}.table{width:100%;border-collapse:collapse;color:var(--text);font-size:.92rem}.table th{text-align:left;font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:var(--surface-2);padding:.7rem .9rem;border-bottom:1px solid var(--border)}.table td{padding:.75rem .9rem;border-bottom:1px solid var(--border);color:var(--text)}.table tbody tr:hover{background:var(--surface-2)}.nav{display:flex;flex-wrap:wrap;gap:.25rem}.nav a{display:inline-flex;align-items:center;gap:.5rem;min-height:36px;padding:.4rem .9rem;border-radius:999px;color:var(--muted);text-decoration:none;font-weight:500}.nav a:hover{background:var(--surface-2);color:var(--text)}.nav a.active,.nav a[aria-current]{background:var(--primary-soft);color:var(--primary-text)}.app-shell{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh;min-height:100dvh}.sidebar{background:var(--surface);border-right:1px solid var(--border);padding:1rem;display:flex;flex-direction:column;gap:1rem}.sidebar .nav{flex-direction:column}.topbar{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap;padding:1rem 1.25rem;border-bottom:1px solid var(--border);background:var(--surface)}.main{min-width:0;padding:1.25rem}@media (max-width:767px){.app-shell{grid-template-columns:1fr}.sidebar{border-right:0;border-bottom:1px solid var(--border);padding:.75rem;position:sticky;top:0;z-index:5}.sidebar .nav{flex-direction:row;flex-wrap:nowrap;overflow-x:auto}.main{padding:1rem}.table-wrap .table{min-width:560px}}@media (pointer:coarse){.btn,.input,.nav a{min-height:44px}}}</style>
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Checkout & Confirmation - ShopMate Commerce</title>
   <style>
     /* =============================================================
-       1. DESIGN SYSTEM VARIABLES (Identical to Homepage & Cart)
+       1. DESIGN SYSTEM (Shared across all ShopMate pages)
        ============================================================= */
     :root {
       --primary: #2563eb;
@@ -43,7 +43,7 @@
     }
 
     /* =============================================================
-       2. TOP NAVIGATION
+       2. TOP NAVIGATION BAR
        ============================================================= */
     .navbar {
       position: sticky;
@@ -61,7 +61,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 16px;
     }
 
     .brand-logo {
@@ -81,6 +81,7 @@
       color: var(--primary);
     }
 
+    /* Multi-step progress bar */
     .nav-steps {
       display: flex;
       align-items: center;
@@ -180,7 +181,7 @@
       height: 20px;
     }
 
-    /* Input Field Elements */
+    /* Form Inputs */
     .form-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -1020,7 +1021,7 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
     const FREE_SHIPPING_THRESHOLD = 50;
     const STANDARD_SHIPPING = 4.99;
 
-    // Mock icons
+    // SVG icon fallbacks matching the product catalog
     const productIcons = {
       "prod-1": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>`,
       "prod-2": `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="7"/><polyline points="12 9 12 12 13.5 13.5"/><path d="M16.51 17.35l-.35 3.83a2 2 0 0 1-2 1.82H9.83a2 2 0 0 1-2-1.82l-.35-3.83m.03-10.7l.35-3.83A2 2 0 0 1 9.83 1h4.34a2 2 0 0 1 2 1.82l.35 3.83"/></svg>`,
@@ -1059,7 +1060,6 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
     const cardFieldsContainer = document.getElementById("cardFieldsContainer");
     const btnAutofillCard = document.getElementById("btnAutofillCard");
 
-    // Payment tab toggling
     tabCard.addEventListener("click", () => {
       tabCard.classList.add("selected");
       tabCod.classList.remove("selected");
@@ -1130,10 +1130,8 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
       checkoutGrandTotal.textContent = `$${grandTotal.toFixed(2)}`;
     }
 
-    // Place Order Action & Validation
+    // Place Order Validation & Processing
     btnPlaceOrder.addEventListener("click", () => {
-      const form = document.getElementById("checkoutForm");
-      
       const fullName = document.getElementById("fullName");
       const email = document.getElementById("email");
       const phone = document.getElementById("phone");
@@ -1142,7 +1140,6 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
       const state = document.getElementById("state");
       const zipCode = document.getElementById("zipCode");
 
-      // Simple validation check
       let isValid = true;
       [fullName, email, phone, street, city, state, zipCode].forEach(input => {
         if (!input.value.trim()) {
@@ -1153,7 +1150,6 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
         }
       });
 
-      // Simple email pattern check
       if (email.value.trim() && !email.value.includes("@")) {
         email.classList.add("invalid");
         isValid = false;
@@ -1164,7 +1160,7 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
         return;
       }
 
-      // Simulate network & payment delay
+      // Simulated network & payment processing
       btnPlaceOrder.disabled = true;
       btnSpinner.style.display = "inline-block";
       btnText.textContent = "Processing Order...";
@@ -1179,10 +1175,10 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
           state: state.value.trim(),
           zipCode: zipCode.value.trim(),
           paymentMethod: document.querySelector('input[name="paymentOption"]:checked').value === "credit_card" 
-            ? "Test Card (Ending in 4242)" 
+            ? "Test Credit Card (Ending in 4242)" 
             : "Cash on Delivery"
         });
-      }, 1200);
+      }, 1000);
     });
 
     function generateOrderId() {
@@ -1220,12 +1216,11 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
       // 2. Clear Cart from LocalStorage
       localStorage.removeItem(STORAGE_KEY);
 
-      // 3. Switch UI to Confirmation View
+      // 3. Switch UI to Confirmation Screen
       renderConfirmationView(orderRecord);
     }
 
     function renderConfirmationView(order) {
-      // Hide checkout form and nav steps
       checkoutMainGrid.style.display = "none";
       confirmationView.style.display = "block";
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1233,7 +1228,6 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
       document.getElementById("navStepCheckout").classList.remove("active");
       document.getElementById("navStepComplete").classList.add("active");
 
-      // Fill confirmation details
       document.getElementById("confOrderId").textContent = order.orderId;
       document.getElementById("confCustomerName").textContent = order.customer.fullName;
       document.getElementById("confEmail").textContent = order.customer.email;
@@ -1242,7 +1236,6 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
       document.getElementById("confCityStateZip").textContent = `${order.customer.city}, ${order.customer.state} ${order.customer.zipCode}`;
       document.getElementById("confPaymentMethod").textContent = order.customer.paymentMethod;
 
-      // Calculate 4 business days for delivery preview
       const deliveryDate = new Date();
       deliveryDate.setDate(deliveryDate.getDate() + 4);
       document.getElementById("confDeliveryDate").textContent = deliveryDate.toLocaleDateString("en-US", {
@@ -1251,7 +1244,6 @@ body > header.navbar > div.nav-container > div.nav-secure-badge > span{color:#0f
         day: "numeric"
       });
 
-      // Item rows
       const itemsBody = document.getElementById("confItemsBody");
       itemsBody.innerHTML = order.items.map(item => `
         <tr>
